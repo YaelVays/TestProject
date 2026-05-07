@@ -1,0 +1,92 @@
+.list-container {
+  padding: 30px;
+  direction: rtl; /* עבודה בעברית */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.header-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #2c3e50;
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.btn-add {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.btn-add:hover {
+  background-color: #0056b3;
+}
+
+.candidate-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px; /* יוצר מרווח בין השורות */
+}
+
+.candidate-table th {
+  padding: 15px;
+  background-color: #ffffff;
+  color: #7f8c8d;
+  font-weight: 500;
+  text-align: right;
+  border-bottom: 2px solid #dee2e6;
+}
+
+/* עיצוב לשורות שנוצרות ע"י ה-CandidateItem */
+::ng-deep tr[app-candidate-item] {
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+::ng-deep tr[app-candidate-item]:hover {
+  transform: scale(1.01);
+  background-color: #f1f8ff;
+}
+.filter-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.filter-bar button {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.filter-bar button:hover {
+  background-color: #f0f7ff;
+  border-color: #007bff;
+}
+
+.filter-bar button.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}

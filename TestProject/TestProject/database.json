@@ -1,0 +1,36 @@
+{
+  "Candidates": [
+    {
+      "Id": 1,
+      "FullName": "string",
+      "Email": "string",
+      "Phone": "string",
+      "Stack": 0,
+      "YearsOfExperience": 0,
+      "InterviewerNotes": "string",
+      "DeadlineDate": "2026-05-07T11:30:02.403Z",
+      "Assignment": {
+        "Title": "string",
+        "Description": "string",
+        "DueDate": "2026-05-07T11:30:02.403Z",
+        "Difficulty": 0,
+        "SentDate": "2026-05-07T11:30:02.403Z",
+        "ProjectUrl": "string",
+        "CandidateNotes": "string",
+        "SubmissionDate": "2026-05-07T11:30:02.403Z",
+        "IsLate": true,
+        "CodeScore": 0,
+        "ArchitectureScore": 0,
+        "UiScore": 0,
+        "RequirementsScore": 0,
+        "ReviewerNotes": "string",
+        "FinalScore": 0,
+        "Recommendation": 0
+      },
+      "Status": 0,
+      "HomeAssignmentStatus": 0,
+      "IsDeleted": false
+    }
+  ],
+  "Assignments": []
+}

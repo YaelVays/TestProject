@@ -1,0 +1,25 @@
+<div class="list-container">
+  
+  <div class="filter-bar">
+  <button [class.active]="currentFilter === 'all'" (click)="applyFilter('all')">
+    כל המועמדים
+  </button>
+  <button [class.active]="currentFilter === 'recommended'" (click)="applyFilter('recommended')">
+    🔝 מומלצים להמשך
+  </button>
+  <button [class.active]="currentFilter === 'not-submitted'" (click)="applyFilter('not-submitted')">
+    ⏳ טרם הגישו
+  </button>
+</div>
+
+<table class="candidate-table">
+  <tbody>
+    <tr *ngFor="let item of filteredCandidates" 
+        [app-candidate-item] 
+        [candidate]="item"
+        (delete)="deleteCandidate($event)"
+        (view)="viewDetails($event)">
+    </tr>
+  </tbody>
+</table>
+</div>

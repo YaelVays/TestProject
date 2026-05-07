@@ -1,0 +1,17 @@
+<div class="dashboard-container" *ngIf="stats">
+  <h2>תמונת מצב ניהולית</h2>
+  
+  <div class="stats-grid">
+    <div class="stat-card"><h3>מועמדים</h3><p class="number">{{stats.totalCandidates}}</p></div>
+    <div class="stat-card"><h3>הוגשו</h3><p class="number">{{stats.assignmentsSubmitted}}</p></div>
+    <div class="stat-card"><h3>באיחור</h3><p class="number danger">{{stats.lateSubmissions}}</p></div>
+    <div class="stat-card"><h3>ממוצע ציונים</h3><p class="number success">{{stats.averageFinalScore | number:'1.1-1'}}</p></div>
+  </div>
+
+  <h3>🔝 חמשת המומלצים ביותר</h3>
+  <ul class="top-list">
+    <li *ngFor="let c of topCandidates">
+      {{c.fullName}} - <span class="score">{{c.assignment.finalScore}}</span>
+    </li>
+  </ul>
+</div>

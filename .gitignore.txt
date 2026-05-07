@@ -1,0 +1,15 @@
+# Visual Studio files
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+
+# Angular files
+ClientTestProject/test-project/node_modules/
+ClientTestProject/test-project/.angular/
+ClientTestProject/test-project/dist/
+
+# Logs and DB
+database.json
+*.log
